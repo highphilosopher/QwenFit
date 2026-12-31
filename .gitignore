@@ -1,0 +1,7 @@
+/runtime/
+/models/
+/.qwen-*/
+/tests/.tmp-*/
+/.codex/
+*.partial
+*.gguf

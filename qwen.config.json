@@ -1,0 +1,18 @@
+﻿{
+    "ServerPath":  "runtime/b13846/llama-server.exe",
+    "ModelPath":  "models/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+    "EmbeddingPath":  "models/ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
+    "ContextSize":  65536,
+    "CacheTypeK":  "q8_0",
+    "CacheTypeV":  "q8_0",
+    "GpuLayers":  99,
+    "Device":  "",
+    "BatchSize":  512,
+    "MicroBatchSize":  128,
+    "ContextCheckpoints":  0,
+    "Port":  8080,
+    "Alias":  "qwen4-local",
+    "MtpTokens":  0,
+    "MoeCacheFit":  false,
+    "StartupTimeoutSeconds":  600
+}
